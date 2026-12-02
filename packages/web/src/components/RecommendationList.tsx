@@ -14,7 +14,7 @@ export function RecommendationList({ items }: RecommendationListProps) {
     <Card>
       <div className="flex items-center gap-2">
         <Sparkles className="h-5 w-5 text-indigo" />
-        <h2 className="text-xl font-light text-slate">改善提案</h2>
+        <h2 className="text-xl font-light text-slate">確かめる点</h2>
       </div>
       <ul className="mt-5 space-y-3 text-sm leading-6 text-slate-muted">
         {items.map((item) => (

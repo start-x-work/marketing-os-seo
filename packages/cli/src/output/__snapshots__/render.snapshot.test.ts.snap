@@ -27,13 +27,13 @@ exports[`CLI render output snapshots > --format json 1`] = `
 `;
 
 exports[`CLI render output snapshots > --format markdown 1`] = `
-"### url
+"### summary
+
+規則による検査 2 件のうち、確かめる点 0 件
+
+### url
 
 https://example.com
-
-### totalScore
-
-72
 
 ### checks
 
@@ -82,8 +82,8 @@ No explicit block for the tracked AI crawlers.
 `;
 
 exports[`CLI render output snapshots > human-readable table summary 1`] = `
-"url: https://example.com
-totalScore: 72
+"summary: 規則による検査 2 件のうち、確かめる点 0 件
+url: https://example.com
 checks
   - {"id":"llmo.structured-data","label":"AI-readable structured data","score":100,"weight":3,"detail":"AI-friendly types: Article"}
   - {"id":"llmo.ai-bots","label":"AI bot crawl policy","score":100,"weight":2,"detail":"No explicit block for the tracked AI crawlers."}
