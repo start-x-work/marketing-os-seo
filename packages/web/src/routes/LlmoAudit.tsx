@@ -3,7 +3,6 @@ import { useState } from "react";
 import { CheckList } from "../components/CheckList";
 import { FeatureHeader } from "../components/FeatureHeader";
 import { RecommendationList } from "../components/RecommendationList";
-import { ScoreCard } from "../components/ScoreCard";
 import { Button } from "../components/ui/Button";
 import { Card } from "../components/ui/Card";
 import { Input } from "../components/ui/Input";
@@ -74,7 +73,12 @@ function ResultArea({
 
   return (
     <div className="space-y-6">
-      <ScoreCard label="LLMO Score" score={result.totalScore} />
+      <Card>
+        <p className="text-slate">
+          規則による検査 {result.checks.length} 件のうち、確かめる点{" "}
+          {result.checks.filter((check) => check.score < 70).length} 件
+        </p>
+      </Card>
       <CheckList checks={result.checks} />
       <RecommendationList items={result.recommendations} />
     </div>

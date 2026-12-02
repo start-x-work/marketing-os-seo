@@ -2,7 +2,7 @@
 
 AI-native SEO toolkit for the LLMO era.
 
-v1.1 provides a semver-stable core API on top of `@start-x-work/mos-kit`, plus CLI and Web UI. The toolkit focuses on diagnosis, evaluation, and editable planning artifacts. It does not automate publishing or generate final content on behalf of the user.
+v1.2 provides a semver-stable core API on top of `@start-x-work/mos-kit`, plus CLI and Web UI. The toolkit focuses on diagnosis, evaluation, and editable planning artifacts. It does not automate publishing or generate final content on behalf of the user. Fetches refuse private and loopback hosts.
 
 思想・境界線・v0.1 の約束は **[manifesto / SEO 編](https://github.com/start-x-work/manifesto/blob/main/seo/README.md)** およびハブ全体 **[manifesto](https://github.com/start-x-work/manifesto)** を参照。
 
@@ -22,7 +22,7 @@ v1.1 provides a semver-stable core API on top of `@start-x-work/mos-kit`, plus C
 - 公開・入稿の自動化、および最終成果物（本文）のユーザー代理での生成
 - 内部ネットワーク・非公開ホストへのアクセス（下記 SSRF 保護のとおり拒否します）
 
-診断スコアは公開仕様（下記 Sources）に基づく **目安** であり、特定の成果を約束するものではありません。OSS 版と商用版の境界は下記「OSS vs Commercial」を参照してください。
+画面と表は合計点を出さず、「規則による検査 n 件のうち、確かめる点 m 件」と出します。JSON には互換のため `totalScore` が残ります。OSS 版と商用版の境界は下記「OSS vs Commercial」を参照してください。
 
 ## Install
 
@@ -39,7 +39,7 @@ npm install -g @start-x-work/mos-seo
 mos-seo audit site https://example.com
 ```
 
-## v1.0 CLI Features
+## v1.2 CLI Features
 
 - LLMO/AEO診断 / LLMO/AEO Audit: `mos-seo audit llmo <url>`
 - サイト診断・内部対策 / Technical SEO Audit: `mos-seo audit site <url>`
@@ -74,7 +74,7 @@ AI キーと GSC OAuth は **BYOK**（ブラウザ sessionStorage）。運営側
 
 ## Packages
 
-- `packages/core` — semver-stable SEO API (v1.1+), built on `@start-x-work/mos-kit`
+- `packages/core` — semver-stable SEO API (v1.2+), built on `@start-x-work/mos-kit`
 - `packages/cli` — `mos-seo` command line interface
 - `packages/web` — Cloudflare Pages Web UI
 - shared foundation — [`@start-x-work/mos-kit`](https://github.com/start-x-work/mos-kit)

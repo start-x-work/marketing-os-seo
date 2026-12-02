@@ -7,6 +7,14 @@ the library).
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-02
+
+`@start-x-work/mos-seo` and `@start-x-work/marketing-os-seo-core` are 1.2.1.
+Public export names and the `auditLLMO` / `auditSite` result fields are unchanged.
+`safe-fetch` is re-exported from `@start-x-work/mos-kit` `^0.3.0`.
+Table and markdown output, and the Web LLMO screen, no longer show `totalScore`.
+JSON output still includes it. The library result still includes it.
+
 ## [1.2.0] - 2026-09-28
 
 `@start-x-work/mos-seo` 1.1.1 → **1.2.0**; `@start-x-work/marketing-os-seo-core`
