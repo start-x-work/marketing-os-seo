@@ -13,6 +13,7 @@
 - main に直接 push しない。PR だけ。force push は --force-with-lease だけ。
 - PR の前に、このリポジトリのゲートを手元で流す：`pnpm lint && pnpm build && pnpm test && pnpm typecheck`
 - ほかのエージェントが作った PR は、ブランチを取り直して手元でゲートを流してから信じる。
+- コードレビューは Grok Build で行う。Codex は使わない。
 - 公開（npm publish・デプロイ・タグ）はしない。流すコマンドを報告に書く。
 - 鍵・トークン・.env を作らない、読まない、記録に出さない。`.env.example` だけ。
 
